@@ -5,7 +5,7 @@
 
 - 本项目以**主管**负责技术方案、专员分工和交付闭环，**专员**负责具体实现、测试与成果证据。实际线程、工作根、权限、模型和已绑定主 Issue 依正式运行入口与原事项核实。
 - 用户与 **ChatGPT 办公室**的主管（Bot）／专员讨论目标、取舍和跨组织事项；GitHub Issue／PR 承载正式公文，本项目内部按已授权范围使用 A2A。
-- 团队共用制度：[Cabinet/GOVERNANCE.md](https://github.com/smart-shadow/Cabinet/blob/main/GOVERNANCE.md)；版本采用：[同步规范](https://github.com/smart-shadow/Cabinet/blob/main/organization/source-sync.md)。本项目根 `AGENTS.md` 是专业规则正本。
+- 团队共用制度：[Cabinet/TEAM.md](https://github.com/smart-shadow/Cabinet/blob/main/TEAM.md)；版本采用：[同步规范](https://github.com/smart-shadow/Cabinet/blob/main/organization/source-sync.md)。本项目根 `AGENTS.md` 是专业规则正本。
 
 - This repository is a Chinese research/course repo for Heuristic Learning, not an EasyVibe fork with unchanged content.
 - Reuse EasyVibe's VitePress/course structure, but keep public copy, metadata, examples, and README focused on Heuristic Learning.
