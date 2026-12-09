@@ -96,7 +96,7 @@ npm run verify
 
 这个命令会重新生成主线实验的 `experiments/*/latest.json`，并用 `scripts/check-experiment-reports.py` 检查每个报告是否包含 baseline/heuristic 对照、feedback 和下一轮可维护的 candidate update。
 同时，`scripts/check-course-structure.py` 会检查课程页面、示例目录、package scripts、测试文件和课程大纲矩阵是否一致。
-GitHub Actions 的 `Verify course repository` workflow 和 Pages 部署也会运行同一条验证命令，因此 PR、主分支和发布站点使用同一套课程门槛。
+GitHub Actions 的 `Verify course repository` workflow 在 PR 上运行同一条验证命令；合并到主分支后，Pages 部署会再次运行该命令并发布站点，因此 PR、主分支和发布站点使用同一套课程门槛。
 
 ## 禁止事项
 
