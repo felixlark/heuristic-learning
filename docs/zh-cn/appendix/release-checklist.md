@@ -117,7 +117,7 @@ GitHub Pages 发布后，应确认：
 - `/course-manifest.json`、`/course-manifest.schema.json`、`/example-registry.json`、`/code-tour.json`、`/benchmark-summary.json`、`/ablation-plan.json`、`/artifact-gap-analysis.json`、`/troubleshooting-tree.json`、`/case-registry.json`、`/source-to-case-playbook.json`、`/learning-outcomes.json`、`/checkpoint-registry.json`、`/evaluation-metrics.json`、`/paper-blueprint.json`、`/visual-verification.json`、`/visual-acceptance-log.json`、`/x-sources.json`、`/experiment-report.schema.json` 能访问。
 - README、`CITATION.cff`、`LICENSE` 和 `CHANGELOG.md` 彼此一致。
 - `SECURITY.md`、来源登记和 issue/PR 模板对敏感来源的要求一致。
-- GitHub Actions 的 `Verify course repository` 和 Pages deploy workflow 都通过。
+- PR 的 `Verify course repository` 通过；合并后的 Pages deploy workflow 通过，且该 workflow 内再次执行了同一 `npm run verify`。
 - 官方 Browser/IAB 或 Chrome 插件完成 [视觉与浏览器验收](/zh-cn/appendix/visual-verification) 中的必验路径；未完成时只能写 `required-before-release`，不能写通过。
 - `npm run release:readiness:check` 通过，证明本地验证和官方浏览器验收都已经闭合。
 
