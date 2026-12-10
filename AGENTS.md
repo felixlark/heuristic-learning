@@ -58,3 +58,13 @@ Issue／PR 是业务事实正本，A2A 只负责唤醒和交接，主管实际�
 主管完成原 Issue 写入并读回，再按接收方角色完成目标主管 Queue 入队或本组织专员官方直投回执后，立即从该交办返回。不要在同一回合等待 ACK、消费、开工、构建、安装、发布、设备验收或最终完成；实际后续由原 Issue／PR、专员回件或既有正式触发续办。
 
 研究事项沿用 Research #11。专员用来源、案例或可运行示例支持结论，记录命令、测试路径和实测结果。主管按原 Issue 核对证据，并区分规则已保存、事件实际送达和业务验收。
+
+## iOS 真机测试入口
+
+- **真机只走 Ghosthand。** 调试或验收真实 iPhone／iPad 时，统一使用 Ghosthand Skill／CLI 的截图、设备端 OCR、点击、滑动、输入和日志能力。禁止使用 XCUITest、XCUIAutomation、Appium／WDA 或其他 UI Automation 操作真机。
+- **Simulator 边界。** Simulator 上的 Swift Testing、单元／集成测试和必要语义 UI 测试可使用。Simulator 通过只证明其覆盖范围，不能替代真机证据。
+- **故障处理。** Ghosthand 不可用、设备未连接或签名／配对失败时，按工具故障记录阻点、影响和恢复条件，禁止回退到 UI Automation。
+- **真机证据最低集。** 至少记录 Ghosthand 版本、实际设备与 OS、构建号、目标旅程、关键截图／OCR、操作结果和未验项。证据不全时保留未验项，不记 `adopted`。
+- **采用边界。** 只收到通知、只安装 Ghosthand 或只修改文档都不等于实际采用。首个适用真机任务必须按上述入口执行并读回完整证据，才能记录真实采用。
+
+本条采用 Cabinet [§7「iOS 真机测试入口」](https://github.com/smart-shadow/Cabinet/blob/b7cae285900c6a9c07f1cf4f7843539d0b6ba06c/TEAM.md#ios-真机测试入口)，不改变设备授权、共享 writer、暂停、业务 Issue／PR 或现有发布流程。
