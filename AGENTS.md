@@ -65,6 +65,14 @@ Issue／PR 是业务事实正本，A2A 只负责唤醒和交接，主管实际�
 - **Issue 四段正文。** 普通 Issue、`In progress`、`In review` 和 `Done` 前的正文固定使用 `### 原始消息`、`### 已完成`、`### 缺口与堵点`、`### 建议与选项`，按此顺序出现且不得增加第五段。`### 已完成` 只写这四个字。`Todo` 决策卡保留“用户意图／拟定方案／待决选项”三块模板，不套四段。
 - **迁移边界。** 新建、更新和重写的 Issue 使用四段正文。现有 Issue 在各自下一次正文更新时迁移，不批量重写。Issue／PR 继续保存目标、授权、writer、暂停、证据和验收，A2A/1 只承载定位、动作和责任交接。
 
+## Pin 驱动的心跳
+
+- 项目组主管任务进入 Codex sidebar 的 Pinned 区时，Codex Plus 通过现有受管页面 CDP 投递带事实版本和幂等键的结构化任务。主管实际消费后，作为 Project 与 heartbeat 生命周期的唯一 writer，创建或复用一个本项目 Project，Status 固定为 `Backlog / Todo / In progress / In review / Done`，并通过官方 automation 入口创建或恢复本项目唯一 heartbeat。
+- 多个受管窗口按并集判断。任一窗口仍 Pin 就保持 heartbeat 启用，`manual_hold` 继续优先。只有全部受管窗口明确 Unpin、观察覆盖完整且没有 `unknown` 时，才通过官方 automation 入口把已登记 heartbeat 置为 `PAUSED`。Unpin 不改 Project 五列、fields、views、cards、Issue、评论和 heartbeat 的 ID、target、rrule、prompt 或历史。
+- 重复 Pin、页面重载、断线恢复和延迟消息沿用同一幂等键，不重复创建 Project、Issue、专员或 heartbeat。用户手工暂停时保留 `manual_hold` 及原因、时间和操作者，普通 Pin 不得覆盖或清除。`manual_hold=unknown` 或登记不完整时 fail closed，不恢复 heartbeat。
+- 页面只观察 Pinned 区、核对项目组与主管线程身份并经受管 CDP 投递，不保存凭据、不直接修改 automation 文件、不代建 Project、Issue、专员或 heartbeat。投递、主管消费、Project 创建或复用、heartbeat 状态变更和业务验收分别留证，不以任务已注入代替后续实际读回。
+- 新建、续办、换任、恢复项目、收到普通交办或只更新提示，都不自动创建或启用 heartbeat。只有合法 Pin 事件触发相应生命周期动作。
+
 ## iOS 真机测试入口
 
 - **真机只走 Ghosthand。** 调试或验收真实 iPhone／iPad 时，统一使用 Ghosthand Skill／CLI 的截图、设备端 OCR、点击、滑动、输入和日志能力。禁止使用 XCUITest、XCUIAutomation、Appium／WDA 或其他 UI Automation 操作真机。
