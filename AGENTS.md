@@ -59,6 +59,12 @@ Issue／PR 是业务事实正本，A2A 只负责唤醒和交接，主管实际�
 
 研究事项沿用 Research #11。专员用来源、案例或可运行示例支持结论，记录命令、测试路径和实测结果。主管按原 Issue 核对证据，并区分规则已保存、事件实际送达和业务验收。
 
+## A2A/1 与 Issue 正文
+
+- **A2A/1 机读尾。** 新 A2A 消息使用单行 `A2A/1 {JSON}`，放在固定句之后，作为最后一条非空行。正式派工、完成回件、卡点和结案必须带 `issue`，并写全 `intent`、`action`、`reply`。`intent=block` 还必须带 `blocker`。旧 `A2A|do|...` 尾巴继续可读，历史消息不批量改写。
+- **Issue 四段正文。** 普通 Issue、`In progress`、`In review` 和 `Done` 前的正文固定使用 `### 原始消息`、`### 已完成`、`### 缺口与堵点`、`### 建议与选项`，按此顺序出现且不得增加第五段。`### 已完成` 只写这四个字。`Todo` 决策卡保留“用户意图／拟定方案／待决选项”三块模板，不套四段。
+- **迁移边界。** 新建、更新和重写的 Issue 使用四段正文。现有 Issue 在各自下一次正文更新时迁移，不批量重写。Issue／PR 继续保存目标、授权、writer、暂停、证据和验收，A2A/1 只承载定位、动作和责任交接。
+
 ## iOS 真机测试入口
 
 - **真机只走 Ghosthand。** 调试或验收真实 iPhone／iPad 时，统一使用 Ghosthand Skill／CLI 的截图、设备端 OCR、点击、滑动、输入和日志能力。禁止使用 XCUITest、XCUIAutomation、Appium／WDA 或其他 UI Automation 操作真机。
