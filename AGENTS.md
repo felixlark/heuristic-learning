@@ -1,6 +1,6 @@
 # Heuristic Learning Repo Guidance
 
-每个可独立验收的新目标各开一条短 Issue，绑定一名新专员。不得向旧案追加新目标。原验收范围内的补证、退修与收尾沿原案办理。保留既有授权、暂停和唯一写入权，不经主管中转。
+每个可独立验收的新目标各开一条短 Issue，绑定一名新专员。不得向旧案追加新目标。原验收范围内的补证、退修与收尾沿原案办理。保留既有授权、暂停和唯一写入权。
 
 ## 岗位分工
 
@@ -82,6 +82,6 @@ Issue／PR 是业务事实正本，A2A 只负责唤醒和交接，秘书实际�
 
 在原案授权范围内，核学习实验、评估和复现。
 
-手工暂停 manual_hold 优先，保留原因、时间和操作者。Pin、页面恢复和重复消息不能覆盖或清除暂停。manual_hold 为 unknown 或登记不完整时不创建、不恢复 heartbeat。Codex Plus 不保存凭据，不直接修改 automation 文件。已撤销的主管调度不再启用。
+手工暂停 manual_hold 优先，保留原因、时间和操作者。Pin、页面恢复和重复消息不能覆盖或清除暂停。manual_hold 为 unknown 或登记不完整时不创建、不恢复 heartbeat。Codex Plus 不保存凭据，不直接修改 automation 文件。不恢复旧心跳。
 
-仅在 SmartShadow 自然巡检时，先读 [TEAM.md 现行巡检条款](https://github.com/smart-shadow/Cabinet/blob/main/TEAM.md#a40-巡检与秘书逐案接办)及本根 AGENTS.md，再读本根[主管巡检点.md](主管巡检点.md)最新版，逐项执行并记录版本、结果和缺口。
+SmartShadow 错峰巡检时，本组织主管按[主管巡检与上报条件](https://github.com/smart-shadow/Cabinet/blob/main/TEAM.md#a40-巡检与秘书逐案接办)履职，逐项核对本根[主管巡检点](主管巡检点.md)。
