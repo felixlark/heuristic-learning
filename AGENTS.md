@@ -29,7 +29,7 @@
 - 未答旧卡只在唯一原 Issue 迁移一次，保留 `decision_key`、`fact_revision` 和 `return_to`；已答决定按真实选择继续，归属或结果未确认时保留 unknown，不视为默认选择。
 - 只有不可逆动作、外部授权、本人认证或答案决定整个后续路径时，才暂停受影响部分。不得自答、假定选项或因等待立即结束任务。
 - 设置、配置保存、自然运行和业务验收分别取证。未读回实际 `model`、`provider` 和 `effort` 时，以 unknown 记录，不凭规则文本宣称配置已生效。
-- 保留现有 dirty checkout。编辑前检查 `git status`，不新建 worktree，不清理历史资源；在规范 checkout 串行写入并使用唯一 writer。
+- 编辑前检查 `git status`，保留未提交改动和历史资源。按 [TEAM.md 第七节](https://github.com/smart-shadow/Cabinet/blob/main/TEAM.md#七工程来源与风险控制)使用独立工作树和短分支。同一路径可并行修改，原 PR 核对合并后双方行为。
 - 开发交付由原结果负责人连续完成相称检查、commit、push、PR、必要评审、合并和既定部署验收。普通 Codex 自动评审不是默认等待门，任务或仓库负责人明确要求的评审条件继续执行。
 - 第三方署名、许可和真实引用保持原样。公开内容及元数据按当前公开身份核验规则检查。
 
