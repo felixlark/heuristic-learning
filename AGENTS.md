@@ -42,4 +42,4 @@
 
 手工暂停 manual_hold 优先，保留原因、时间和操作者。Pin、页面恢复和重复消息不能覆盖或清除暂停。manual_hold 为 unknown 或登记不完整时不创建、不恢复 heartbeat。Codex Plus 不保存凭据，不直接修改 automation 文件。不恢复旧心跳。
 
-SmartShadow 错峰巡检时，本组织主管按[主管巡检与上报条件](https://github.com/smart-shadow/Cabinet/blob/main/TEAM.md#a40-巡检与秘书逐案接办)履职，逐项核对本根[主管巡检点](主管巡检点.md)。
+SmartShadow 自然触发本组织巡检时，当轮主管按[主管巡检与上报条件](https://github.com/smart-shadow/Cabinet/blob/main/TEAM.md#a40-巡检与秘书逐案接办)履职，逐项核对本根[主管巡检点](主管巡检点.md)。
