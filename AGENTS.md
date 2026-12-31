@@ -1,10 +1,10 @@
 # Heuristic Learning Repo Guidance
 
-按[团队接单规则](https://github.com/smart-shadow/Cabinet/blob/main/TEAM.md#直接交办准入与执行身份绑定)核原案、授权和暂停。独立新目标一案一名新专员，补证退修沿原案。秘书直连专员，决定与成果按原案 C1–C5 读回。跨线程按[角色矩阵](https://github.com/smart-shadow/Cabinet/blob/main/TEAM.md#a2a-角色矩阵)优先原生 Queue，忙碌或未知必须排队，仅确认空闲可直接启动。
+按[团队接单规则](https://github.com/felixlark/smart-shadow/blob/main/TEAM.md#直接交办准入与执行身份绑定)核原案、授权和暂停。独立新目标一案一名新专员，补证退修沿原案。秘书直连专员，决定与成果按原案 C1–C5 读回。跨线程按[角色矩阵](https://github.com/felixlark/smart-shadow/blob/main/TEAM.md#a2a-角色矩阵)优先原生 Queue，忙碌或未知必须排队，仅确认空闲可直接启动。
 
-按事项查[九部门入口速查](https://github.com/smart-shadow/Cabinet/blob/main/data/department-skill-catalog.md#九部门入口速查)。工程从 Development 进入，实施前读 professional-engineering-baseline，再按需加载 GSE。各功能独立使用 Codex Worktree 和 PR，仅互斥实际冲突写入。编辑前核 git status，保留在途改动和历史资源，未知先对账，按授权交付并实测。
+按事项查[九部门入口速查](https://github.com/felixlark/smart-shadow/blob/main/TEAM.md#项目组采用部门-skill)。工程从 Development 进入，实施前读 professional-engineering-baseline，再按需加载 GSE。各功能独立使用 Codex Worktree 和 PR，仅互斥实际冲突写入。编辑前核 git status，保留在途改动和历史资源，未知先对账，按授权交付并实测。
 
-涉及 iPhone／iPad 真机时，先读[真机测试与证据](https://github.com/smart-shadow/Cabinet/blob/main/TEAM.md#ios-真机测试入口)。真机操作只用 Ghosthand。故障时记录阻塞，入口恢复后仍用 Ghosthand 补验。UI 自动化仅限模拟环境，真机结论须有真实设备证据。
+涉及 iPhone／iPad 真机时，先读[真机测试与证据](https://github.com/felixlark/smart-shadow/blob/main/TEAM.md#ios-真机测试入口)。真机操作只用 Ghosthand。故障时记录阻塞，入口恢复后仍用 Ghosthand 补验。UI 自动化仅限模拟环境，真机结论须有真实设备证据。
 
 **交付与验收**　用独立样本检验学习结果，说明基线、差异和失败条件。
 
@@ -42,4 +42,4 @@
 
 手工暂停 manual_hold 优先，保留原因、时间和操作者。Pin、页面恢复和重复消息均须保持原暂停状态及记录。manual_hold 为 unknown 或登记有缺项时，冻结 heartbeat 的创建和恢复。旧心跳保持停用。凭据由受支持的安全存储管理，Codex Plus 仅使用授权引用，凭据留存量为零。automation 文件只经正式管理入口维护，Codex Plus 直接写入 automation 文件的次数须为零。
 
-SmartShadow 自然触发本组织巡检时，当轮主管按[主管巡检与上报条件](https://github.com/smart-shadow/Cabinet/blob/main/TEAM.md#a40-巡检与秘书逐案接办)履职，逐项核对本根[主管巡检点](主管巡检点.md)。
+SmartShadow 自然触发本组织巡检时，当轮主管按[主管巡检与上报条件](https://github.com/felixlark/smart-shadow/blob/main/TEAM.md#a40-巡检与秘书逐案接办)履职，逐项核对本根[主管巡检点](主管巡检点.md)。
