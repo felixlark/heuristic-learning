@@ -42,4 +42,14 @@
 
 手工暂停 manual_hold 优先，保留原因、时间和操作者。Pin、页面恢复和重复消息均须保持原暂停状态及记录。manual_hold 为 unknown 或登记有缺项时，冻结 heartbeat 的创建和恢复。旧心跳保持停用。凭据由受支持的安全存储管理，Codex Plus 仅使用授权引用，凭据留存量为零。automation 文件只经正式管理入口维护，Codex Plus 直接写入 automation 文件的次数须为零。
 
-SmartShadow 自然触发本组织巡检时，当轮主管按[主管巡检与上报条件](https://github.com/felixlark/smart-shadow/blob/main/TEAM.md#a40-巡检与秘书逐案接办)履职，逐项核对本根[主管巡检点](主管巡检点.md)。
+SmartShadow 自然触发本组织巡检时，当轮主管按[主管巡检与上报条件](https://github.com/felixlark/smart-shadow/blob/main/TEAM.md#a40-巡检与秘书逐案接办)履职，逐项核对本根[主管巡检点](#主管巡检点)。
+
+## 主管巡检点
+
+### heuristic-learning 巡检点
+
+SmartShadow 错峰巡检时，本组织主管按[主管巡检与上报条件](https://github.com/felixlark/smart-shadow/blob/main/TEAM.md#a40-巡检与秘书逐案接办)核对以下专项，在组织内办理、复验并回原案。
+
+#### 专项核查
+
+核独立样本、基线版本与可复现差异。分列未覆盖输入和失败条件，避免用训练结果代替独立验证。
